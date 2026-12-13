@@ -115,8 +115,14 @@ Bilibili：https://search.bilibili.com/all?keyword=APIAuto
 <img width="1020" alt="image" src="https://github.com/TommyLemon/APIAuto/assets/5738175/662603f2-75a2-4480-b329-faebf303a13d">
 
 <br />
+
 优酷：https://i.youku.com/i/UNTg1NzI1MjQ4MA==
 <img width="1207" alt="image" src="https://github.com/TommyLemon/APIAuto/assets/5738175/11ff5315-23a2-4301-8b67-83fac0b7a369">
+
+<br />
+
+Youtube: https://www.youtube.com/watch?v=tjceBetNM-Q
+<img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/e6e986fd-c61f-4c8b-bb8d-2798155245e9" />
 
 
 ### 相关推荐
